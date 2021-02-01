@@ -8,16 +8,9 @@ The world of Aetheria is the product of capitalism taken to its farthest conclus
 1. [The FTL Drive and the Event](#the-ftl-drive-and-the-event)
 2. [The Timeless Ones](#the-timeless-ones)
 3. [The Great Reset](#the-great-reset)
-4. [Corporations](#corporations)
-   * [Finch Cybernetics](#finch-cybernetics)
-   * [Lucent Media](#lucent-media)
-   * [ColferV](#colferv)
-   * [Aeronautics Unlimited](#aeronautics-unlimited)
-   * [Miss Terri's Sugariffic Snack Company](#miss-terris-sugariffic-snack-company)
-   * [Other Factions](#other-factions)
-5. [Ship Parts and Branding Thereof](#patent-ship-parts-advantages-and-catastrophic-failures-thereof)
-6. [Annihilation Scenarios](#a-long-list-of-total-annihilation-reset-scenarios-increasingly-implausible)
-7. [Flavour, Candy or Otherwise](#flavour-candy-or-otherwise)
+4. [Ship Parts and Branding Thereof](#patent-ship-parts-advantages-and-catastrophic-failures-thereof)
+5. [Annihilation Scenarios](#a-long-list-of-total-annihilation-reset-scenarios-increasingly-implausible)
+6. [Flavour, Candy or Otherwise](#flavour-candy-or-otherwise)
 
 
 
