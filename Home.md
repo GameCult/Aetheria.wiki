@@ -36,13 +36,6 @@ lorem ipsum
 
 
 
-# Corporations
-
-
-
-
-
-
 ## Patent Ship Parts, Advantages and Catastrophic Failures Thereof
 
 
