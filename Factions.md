@@ -1,4 +1,4 @@
-### Factions in Aetheria
+# Factions in Aetheria
 
 ## Finch Cybernetics
 
